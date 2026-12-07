@@ -1,1 +1,1 @@
-worker: python aryan_autotoken_bot.py
+worker: python ronaldo_autotoken_bot.py
